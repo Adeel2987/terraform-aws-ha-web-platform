@@ -1,0 +1,6 @@
+# Copy to dev.backend.hcl and fill in your own state bucket.
+bucket         = "my-terraform-state-bucket"
+key            = "aws-ha-web-platform/dev.tfstate"
+region         = "me-central-1"
+dynamodb_table = "terraform-locks"
+encrypt        = true
