@@ -1,0 +1,5 @@
+# Copy to backend.tf to keep state in S3 (with DynamoDB locking), then run:
+#   terraform init -backend-config=environments/dev.backend.hcl
+terraform {
+  backend "s3" {}
+}
