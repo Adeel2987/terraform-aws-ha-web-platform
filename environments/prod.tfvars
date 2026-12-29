@@ -1,0 +1,13 @@
+environment                = "prod"
+region                     = "me-central-1"
+vpc_cidr                   = "10.30.0.0/16"
+az_count                   = 3
+single_nat_gateway         = false
+instance_type              = "t3.small"
+min_size                   = 3
+max_size                   = 6
+desired_capacity           = 3
+enable_deletion_protection = true
+log_retention_days         = 90
+# certificate_arn = "arn:aws:acm:me-central-1:111111111111:certificate/xxxx"
+# alarm_email     = "oncall@example.com"
